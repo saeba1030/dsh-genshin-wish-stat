@@ -1,0 +1,3 @@
+- insert:
+    - id: genshin-wish-stats
+      name: '@local/genshin-wish-stats'

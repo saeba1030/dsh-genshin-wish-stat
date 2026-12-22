@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Genshin wish stats",
+    "description": "Local Genshin Impact wish analytics powered only by miHoYo's official wish-history API. Open Wish stats from the sidebar, use Find in local game logs or paste an official wish link, then sync to see total wishes, 5-star history, and banner pity; Character Event and Weapon Event 5-stars are split into featured UP and standard-pool items, shown as official-community icons with pull-count cards, newest first with pulls since the previous UP, plus average pulls per 5-star and per featured UP. Only official miHoYo endpoints are contacted; no third-party tracker, remote script, or analytics code is loaded, and icon assets are stored locally with the plugin. The authkey stays in DSH's local credential store and wishes are archived on this machine, never sent to a model or another platform. The official service exposes only recent history, while the local archive keeps earlier rows that were synced. Disabling the plugin removes its sidebar entry and page; archived data remains in the DSH data directory."
+  }
+}

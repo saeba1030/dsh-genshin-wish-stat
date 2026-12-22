@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Wish stats">
+  <defs>
+    <linearGradient id="gws-star-gold" x1="8" y1="4" x2="28" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e3b65d"/>
+      <stop offset="1" stop-color="#ad7430"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.4 3.4c.8 6.85 2.4 8.45 9.25 9.25-6.85.8-8.45 2.4-9.25 9.25-.8-6.85-2.4-8.45-9.25-9.25 6.85-.8 8.45-2.4 9.25-9.25Z" fill="url(#gws-star-gold)"/>
+  <path d="M27.2 21.7c.4 3.35 1.17 4.12 4.52 4.52-3.35.4-4.12 1.17-4.52 4.52-.4-3.35-1.17-4.12-4.52-4.52 3.35-.4 4.12-1.17 4.52-4.52Z" fill="url(#gws-star-gold)" opacity=".82"/>
+</svg>
