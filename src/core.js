@@ -242,7 +242,7 @@ export async function fetchWishPage(credential, gachaType, options = {}) {
       signal: requestSignal,
       headers: {
         accept: 'application/json',
-        'user-agent': 'Mozilla/5.0 dsh-genshin-wish-stats/0.1.0',
+        'user-agent': 'Mozilla/5.0 dsh-genshin-wish-stats/0.1.1',
       },
     })
   } catch (error) {

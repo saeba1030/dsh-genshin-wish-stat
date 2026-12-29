@@ -77,7 +77,7 @@ dataDir: D:/DSH-data/genshin-wish-stats  # 可选归档目录；默认 <DSH_HOME
 
 ## 兼容性与开发
 
-- 运行版本：DeepSeek Harness `0.3.0-rc.4`
+- 运行版本：DeepSeek Harness `0.4.0-rc.1`（`engines.dsh`: `^0.4.0-rc.1`）
 - Host：`index.js`、`src/core.js`、`src/discovery.js`、`src/weapon-data.js`
 - Client：`client.js`，使用宿主 React 与 `--dsw-alias-*` 主题变量
 - 图标：`icon.svg`（原创）
