@@ -86,8 +86,8 @@ test('bundle manifest, icon, and localized metadata pass static checks', () => {
   assert.equal(pkg.private, true)
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(pkg.dsh.client.platform, 'web')
-  assert.equal(pkg.version, '0.1.1')
-  assert.equal(pkg.engines.dsh, '^0.4.0-rc.1')
+  assert.equal(pkg.version, '0.1.2')
+  assert.equal(pkg.engines.dsh, '^0.4.0-rc.2')
   assert.equal(pkg.exports['./client'], './client.js')
   assert.equal(pkg.exports['./icon'], './icon.svg')
   for (const locale of ['zh', 'en']) {

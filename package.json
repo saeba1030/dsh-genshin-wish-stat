@@ -1,6 +1,6 @@
 {
   "name": "@local/genshin-wish-stats",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "原神祈愿统计：只从米哈游官方祈愿历史接口读取数据，并在本机归档与分析。",
   "type": "module",
@@ -22,7 +22,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.4.0-rc.1"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {
